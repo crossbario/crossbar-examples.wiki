@@ -4,6 +4,8 @@
 
 Using Kivy for POI, POS or digital signage.
 
+![](https://raw.githubusercontent.com/wiki/crossbario/crossbarexamples/images/iot_digital_signage.jpg)
+
 # Required Hardware
 
 * Pi 2 with Power Supply
