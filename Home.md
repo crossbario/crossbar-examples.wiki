@@ -1,5 +1,5 @@
+* [IoT Devices](IoT Devices)
 * [IoT Projects](IoT Projects)
-
 
 *Cloning this repo*
 
