@@ -8,6 +8,6 @@ It supports development in C, C++, Python, and JavaScript.
 
 # Resources
 
+* [Getting Started with the Intel Edison board on Windows](https://software.intel.com/de-de/articles/getting-started-with-the-intel-edison-board-on-windows)
 * [An Absolute Beginners Guide To The Intel Edison](http://www.instructables.com/id/Absolute-Beginners-Guide-To-The-Intel-Edison/)
-
 
