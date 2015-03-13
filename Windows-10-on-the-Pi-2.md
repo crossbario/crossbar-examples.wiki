@@ -1,0 +1,1 @@
+The new [RaspberryPi 2](http://www.raspberrypi.org/products/raspberry-pi-2-model-b/) features a quad core ARM v7 CPU with 900MHz and 1GB RAM. This is pretty powerful device, capable to run a e.g. full-blown Windows. Actually, Microsoft has [announced Windows 10 support for the Pi2](https://dev.windows.com/en-us/featured/raspberrypi2support).
