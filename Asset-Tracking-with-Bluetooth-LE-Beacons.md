@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/wiki/crossbario/crossbarexamples/images/iot_ble_beacons_asset_tracking.jpg)
