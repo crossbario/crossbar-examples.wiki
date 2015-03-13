@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/wiki/crossbario/crossbarexamples/images/iot_power_strip_metering.jpg)
