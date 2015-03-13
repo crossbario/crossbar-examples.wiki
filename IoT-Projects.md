@@ -1,10 +1,3 @@
-# Devices
-
-* [Raspberry Pi](Raspberry Pi)
-* [Arduino Yun](Arduino Yun)
-* [Tessel](Tessel)
-* [Intel Edison](Intel Edison)
-
 # User Interfaces
 
 * [Realtime Dashboards with D3](Realtime Dashboards with D3)
