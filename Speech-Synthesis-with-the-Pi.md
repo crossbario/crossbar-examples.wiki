@@ -24,11 +24,11 @@ The component of course can also be written in Python using AutobahnPython (eith
 
 In fact, any WAMP supported language that works on the Pi, and that is able to spawn a command line executable could be used.
 
-
-
 # Required Know-how
 
 JavaScript or Python programming.
+
+# Resources
 
 * http://en.wikipedia.org/wiki/Festival_Speech_Synthesis_System
 * https://jeffskinnerbox.wordpress.com/2012/11/26/speech-synthesis-on-the-raspberry-pi/
