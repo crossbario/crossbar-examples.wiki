@@ -2,8 +2,17 @@
 
 # Required Hardware
 
+* a RaspberryPi with Power Supply
+* a [Novation Launchpad](http://novationmusic.de/midi-controllers-digital-dj/launchpad) (with have one!)
+* USB Wifi Stick (when the Pi should hook up to DSL Router over Wifi)
+
+
 # Required Know-how
 
 # Recommended Implementation
 
 # Resources
+
+* http://novationmusic.de/support/product-downloads?product=Launchpad
+* http://d19ulaff0trnck.cloudfront.net/sites/default/files/novation/downloads/4080/launchpad-programmers-reference.pdf
+* http://www.pygame.org/docs/ref/midi.html
