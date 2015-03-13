@@ -10,6 +10,10 @@ Hardware wise, this should work great on both the Pi 1 and Pi 2. Both have 3.5mm
 2. Active Speakers with 3.5mm audio cable
 3. USB Wifi Stick (when the Pi should hook up to DSL Router over Wifi)
 
+# Required Know-how
+
+JavaScript or Python programming.
+
 # Recommended Implementation
 
 [Festival](http://en.wikipedia.org/wiki/Festival_Speech_Synthesis_System) can be scripted from the command line simply invoking the `festival` command line tool with the text to be spoken on standard input (`stdin`).
@@ -23,10 +27,6 @@ The WAMP component can be written in JavaScript using AutobahnJS and run under N
 The component of course can also be written in Python using AutobahnPython (either on Twisted or asyncio).
 
 In fact, any WAMP supported language that works on the Pi, and that is able to spawn a command line executable could be used.
-
-# Required Know-how
-
-JavaScript or Python programming.
 
 # Resources
 
