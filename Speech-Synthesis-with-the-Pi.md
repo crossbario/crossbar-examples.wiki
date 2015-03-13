@@ -2,6 +2,8 @@
 
 Have a text-to-speech engine for user interaction at fixed locations / points-of-interest to interact with users.
 
+![](https://raw.githubusercontent.com/wiki/crossbario/crossbarexamples/images/iot_speech_synthesis.jpg)
+
 # Required Hardware
 
 Hardware wise, this should work great on both the Pi 1 and Pi 2. Both have 3.5mm audio output jackets.
