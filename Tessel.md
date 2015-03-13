@@ -12,5 +12,6 @@ The Tessel 2 is priced at **35 US-$** and can be preordered currently with an es
 
 # Resources
 
-* [First Look: Tessel 2 Embeds Node.js in Your Project for 35 Bucks](http://makezine.com/2015/03/06/first-look-tessel-2-embeds-node-js-in-your-project-for-35-bucks/)* [Tessel 2 Hardware Overview](https://tessel.io/blog/113259439202/tessel-2-hardware-overview)
+* [First Look: Tessel 2 Embeds Node.js in Your Project for 35 Bucks](http://makezine.com/2015/03/06/first-look-tessel-2-embeds-node-js-in-your-project-for-35-bucks/)
+* [Tessel 2 Hardware Overview](https://tessel.io/blog/113259439202/tessel-2-hardware-overview)
 * [A Truly Open Hardware Development Platform](https://tessel.io/blog/112787427217/tessel-2-new-hardware-for-the-tessel-ecosystem)
