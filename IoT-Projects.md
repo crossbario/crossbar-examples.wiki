@@ -1,3 +1,9 @@
+* [Asset Tracking with Bluetooth LE Beacons](Asset Tracking with Bluetooth LE Beacons)
+* [People Tracking with Bluetooth LE Beacons](People Tracking with Bluetooth LE Beacons)
+* [Ambient Sensors Station](Ambient Sensors Station)
+* [Alarm Lights](Alarm Lights)
+* [Power Strip Switching and Metering](Power Strip Switching and Metering)
+
 # User Interfaces
 
 * [Realtime Dashboards with D3](Realtime Dashboards with D3)
