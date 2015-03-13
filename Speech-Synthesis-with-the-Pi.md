@@ -12,7 +12,7 @@ Hardware wise, this should work great on both the Pi 1 and Pi 2. Both have 3.5mm
 
 # Recommended Implementation
 
-Festival can be scripted from the command line simply invoking the `festival` command line tool with the text to be spoken on standard input (`stdin`).
+[Festival](http://en.wikipedia.org/wiki/Festival_Speech_Synthesis_System) can be scripted from the command line simply invoking the `festival` command line tool with the text to be spoken on standard input (`stdin`).
 
 A WAMP app component the provides a procedure for speech output (like `com.example.speak`). When the procedure is called, it will spawn the `festival` command line tool in the background providing the text to be spoken.
 
