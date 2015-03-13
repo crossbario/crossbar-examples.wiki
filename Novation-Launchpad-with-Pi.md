@@ -1,5 +1,12 @@
 # Description
 
+![Launchpad](https://raw.githubusercontent.com/wiki/crossbario/crossbarexamples/images/launchpad1.jpg)
+
+![Launchpad](https://raw.githubusercontent.com/wiki/crossbario/crossbarexamples/images/launchpad2.jpg)
+
+
+![Launchpad Project](https://raw.githubusercontent.com/wiki/crossbario/crossbarexamples/images/iot_novation_launchpad.jpg)
+
 # Required Hardware
 
 * a RaspberryPi with Power Supply
