@@ -20,4 +20,5 @@ Python programming.
 
 * http://mattdyson.org/blog/2013/01/using-an-xbox-360-wireless-controller-with-raspberry-pi/
 * http://www.stuffaboutcode.com/2014/10/raspberry-pi-xbox-360-controller-python.html
+* https://github.com/petrockblog/RetroPie-Setup/wiki/Setting-up-the-XBox360-controller
 * https://github.com/oberstet/scratchbox/tree/master/js/gamepad
