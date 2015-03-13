@@ -12,4 +12,5 @@
 
 ## Output
 
+* [LED Matrix Display](LED Matrix Display)
 * [Speech Synthesis with the Pi](Speech Synthesis with the Pi)
