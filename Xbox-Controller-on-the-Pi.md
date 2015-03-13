@@ -2,6 +2,8 @@
 
 The Xbox controller is a great input device. It features a lot of analog and digital controller elements. Having a game controller like input device can be used in different applications.
 
+![Xbox Controller Project](https://raw.githubusercontent.com/wiki/crossbario/crossbarexamples/images/iot_xbox_controller.jpg)
+
 # Required Hardware
 
 * a RaspberryPi with Power Supply
