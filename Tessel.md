@@ -4,7 +4,14 @@ The Tessel 1 is based on the [NXP LPC1830](http://www.nxp.com/documents/data_she
 
 The Tessel 1 is priced at **75 US-$**.
 
-
 The new Tessel 2 is based on the [MediaTek MT7620](https://wikidevi.com/wiki/MediaTek_MT7620), a highl integrated MIPS-based chip that includes Wifi. This is the same chip used in many home DSL routers.
 
+Like the Arduino Yun, the Tessel 2 uses a MIPS-based Wifi-SoC that is usually used in DSL home routers, and like the Yun, it runs OpenWRT.
+
 The Tessel 2 is priced at **35 US-$** and can be preordered currently with an estimated ship date in August 2015.
+
+# Resources
+
+* [Tessel 2 Hardware Overview](https://tessel.io/blog/113259439202/tessel-2-hardware-overview)
+* [A Truly Open Hardware Development Platform](https://tessel.io/blog/112787427217/tessel-2-new-hardware-for-the-tessel-ecosystem)
+* 
