@@ -5,7 +5,9 @@
 
 # OpenWRT based devices
 
-There are a number of devices running OpenWRT (or a modified version) on an Atheros AR9331.
+There are a number of devices running OpenWRT (or a modified version) on an Qualcomm Atheros AR9331 (for datasheet, see [here](http://www.eeboard.com/wp-content/uploads/downloads/2013/08/AR9331.pdf) or [here](http://www.black-swift.com/files/AR9331.pdf)).
+
+[Atheros](http://www.qca.qualcomm.com/) is a Qualcomm subsidary (acquired in 2011).
 
 ## Single-board Computers
 
