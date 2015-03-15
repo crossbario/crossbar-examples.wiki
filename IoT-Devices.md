@@ -14,6 +14,7 @@ There are a number of devices running OpenWRT (or a modified version) on an Qual
 Based on Qualcomm Atheros AR9331 which is [supported](http://wiki.openwrt.org/doc/hardware/soc/soc.qualcomm.ar71xx) on OpenWRT:
 
 * [Arduino Yun](Arduino Yun)
+* [Seeeduino Cloud](http://www.seeedstudio.com/wiki/Seeeduino_Cloud)
 * [Linino One](http://www.linino.org/product/linino-one/)
 * [Freedog KL25Z](http://www.linino.org/product/freedog-kl25z/)
 
@@ -26,5 +27,8 @@ Based on [Mediatek MT7620n](http://www.anz.ru/files/mediatek/MT7620_Datasheet.pd
 
 ## Modules
 
+Based on Atheros AR9331:
+
 * [Black Swift](http://www.black-swift.com/) and [Black Swift Kickstart](https://www.kickstarter.com/projects/1133560316/black-swift-tiny-wireless-computer)
+* [Dragino HE](http://www.dragino.com/products/linux-module/item/87-he.html)
 * [Chiwawa EVB](http://www.linino.org/product/chiwawa-evb/)
