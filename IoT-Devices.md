@@ -5,9 +5,7 @@
 
 # OpenWRT based devices
 
-There are a number of devices running OpenWRT (or a modified version) on an Qualcomm Atheros AR9331 (for datasheet, see [here](http://www.eeboard.com/wp-content/uploads/downloads/2013/08/AR9331.pdf) or [here](http://www.black-swift.com/files/AR9331.pdf)).
-
-[Atheros](http://www.qca.qualcomm.com/) is a Qualcomm subsidary (acquired in 2011).
+There are a number of devices running OpenWRT (or a modified version) on an Qualcomm Atheros AR9331 (for datasheet, see [here](http://www.eeboard.com/wp-content/uploads/downloads/2013/08/AR9331.pdf) or [here](http://www.black-swift.com/files/AR9331.pdf)). [Atheros](http://www.qca.qualcomm.com/) is a Qualcomm subsidary (acquired in 2011). The ARD9331 is [used in a lot](http://www.linux-mips.org/wiki/Atheros_SOC) of newer Wifi access points and routers, such as the [TP-Link TL-WR703N](http://wiki.openwrt.org/toh/tp-link/tl-wr703n).
 
 ## Single-board Computers
 
