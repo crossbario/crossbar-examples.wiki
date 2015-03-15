@@ -6,6 +6,8 @@ The [Intel Edison](http://www.intel.com/content/www/us/en/do-it-yourself/edison.
 
 It supports development in C, C++, Python, and JavaScript.
 
+The Edison module only has a physical size of 35.5 x 25 x 3.9 mm and a street price of 50 USD.
+
 # Resources
 
 * [Getting Started with the Intel Edison board on Windows](https://software.intel.com/de-de/articles/getting-started-with-the-intel-edison-board-on-windows)
