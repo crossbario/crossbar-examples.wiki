@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/wiki/crossbario/crossbarexamples/images/blackswift_basic_rev2.jpg)
