@@ -30,3 +30,4 @@ Based on Atheros AR9331:
 * [Black Swift](http://www.black-swift.com/) and [Black Swift Kickstart](https://www.kickstarter.com/projects/1133560316/black-swift-tiny-wireless-computer)
 * [Dragino HE](http://www.dragino.com/products/linux-module/item/87-he.html)
 * [Chiwawa EVB](http://www.linino.org/product/chiwawa-evb/)
+* [VoCore](http://vocore.io/store)
