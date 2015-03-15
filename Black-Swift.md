@@ -2,4 +2,4 @@
 
 ![](https://raw.githubusercontent.com/wiki/crossbario/crossbarexamples/images/blackswift_basic_rev2.jpg)
 
-This grew out from a Kickstarter campaign, and is scheduled to ship in **June 2015** for **25 USD**!!
+This grew out from a Kickstarter campaign, scheduled to ship in **June 2015** for **25 USD**!!
