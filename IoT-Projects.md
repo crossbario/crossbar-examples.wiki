@@ -6,7 +6,7 @@
 
 # User Interfaces
 
-The Pi has HDMI, GPU acceleration and runs browsers in [full-screen kiosk mode](https://www.danpurdy.co.uk/web-development/raspberry-pi-kiosk-screen-tutorial/). This allows to build awesome information displays, digital signage and user interfaces using HTML5:
+The Pi has HDMI, GPU acceleration and runs browsers in [full-screen kiosk mode](https://www.danpurdy.co.uk/web-development/raspberry-pi-kiosk-screen-tutorial/) (see also [here](http://blogs.wcode.org/2013/09/howto-boot-your-raspberry-pi-into-a-fullscreen-browser-kiosk/)). This allows to build awesome information displays, digital signage and user interfaces using HTML5:
 
 * [Realtime Dashboards with D3](Realtime Dashboards with D3)
 
