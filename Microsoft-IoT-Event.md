@@ -15,13 +15,13 @@ We offer a Crossbar.io demo instance for use by IoT hackers at Microsoft TechCam
 
 To access this instance, use the URL
 
-ws://23.101.67.214:80/ws 
+ws://crossbar-on-azure-iot.cloudapp.net:80/ws 
 
 for the connection (replacs 'wsuri' with this in most example code).
 
 To avoid conflict between multiple applications running concurrently, we've set up several realms. When you pick a realm, please check the box next to it.
 
-* [ ] microsoft-iot-01
+* [x] microsoft-iot-01
 * [ ] microsoft-iot-02
 * [ ] microsoft-iot-03
 * [ ] microsoft-iot-04
