@@ -1,4 +1,4 @@
-To all hackers at the Microsoft TechCamp: Welcom! We're glad you want to use Crossbar.io. This page gives you information and links to get you started.
+To all hackers at the Microsoft TechCamp: Welcome! We're glad you want to use Crossbar.io. This page gives you information and links to get you started.
 
 ## General information
 
