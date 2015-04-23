@@ -21,7 +21,7 @@ for the connection (replacs 'wsuri' with this in most example code).
 
 To avoid conflict between multiple applications running concurrently, we've set up several realms. When you pick a realm, please check the box next to it (you need to "Edit" the page).
 
-* [x] microsoft-iot-01
+* [ ] microsoft-iot-01
 * [ ] microsoft-iot-02
 * [ ] microsoft-iot-03
 * [ ] microsoft-iot-04
