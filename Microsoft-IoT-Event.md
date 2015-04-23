@@ -1,4 +1,4 @@
-To all hackers at the Microsoft TechCamp: Welcome! We're glad you want to use Crossbar.io. This page gives you information and links to get you started.
+To all hackers at the Microsoft IoT event: Welcome! We're glad you want to use Crossbar.io. This page gives you information and links to get you started.
 
 ## General information
 
@@ -42,9 +42,7 @@ Usage of this demo instance should be restricted to the event! Please set up you
 
 ## Any questions?
 
-Tobias and/or Alex from Tavendo are around at the event. Just ask us.
-
-For questions after the event, there are mailing lists:
+Questions are best asked on the mailing lists:
 
 * [Crossbar.io](https://groups.google.com/forum/#!forum/crossbario)
 * [Autobahn libraries](https://groups.google.com/forum/#!forum/autobahnws)
@@ -53,6 +51,10 @@ For questions after the event, there are mailing lists:
 or you can contact us on twitter: 
 
 @crossbario
+
+on IRC
+
+freenode/autobahn
 
 or via email
 
