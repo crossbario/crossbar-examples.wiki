@@ -19,7 +19,7 @@ ws://crossbar-on-azure-iot.cloudapp.net:80/ws
 
 for the connection (replacs 'wsuri' with this in most example code).
 
-To avoid conflict between multiple applications running concurrently, we've set up several realms. When you pick a realm, please check the box next to it (use "Edit Page").
+To avoid conflict between multiple applications running concurrently, we've set up several realms. When you pick a realm, please check the box next to it (you need to "Edit" the page).
 
 * [x] microsoft-iot-01
 * [ ] microsoft-iot-02
