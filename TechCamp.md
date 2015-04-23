@@ -1,8 +1,23 @@
+To all hackers at the Microsoft TechCamp: Welcom! We're glad you want to use Crossbar.io. This page gives you information and links to get you started.
+
+## General information
+
+The main page is the [Crossbar.io project homepage](http://crossbar.io).
+This has guides to get you started in your language of choice, and with some specific devices.
+
+## Getting started on Azure
+
+Take a look at the [simple instructions](http://crossbar.io/docs/Setup-on-Microsoft-Azure/).
+
+## Connecting to the Demo Instance
+
 We offer a Crossbar.io demo instance for use by IoT hackers at Microsoft TechCamps & other hackathons.
 
 To access this instance, use the URL
 
-ws://23.101.67.214:80
+ws://23.101.67.214:80/ws 
+
+for the connection (replacs 'wsuri' with this in most example code).
 
 To avoid conflict between multiple applications running concurrently, we've set up several realms. When you pick a realm, please check the box next to it.
 
@@ -24,3 +39,21 @@ To avoid conflict between multiple applications running concurrently, we've set 
 * [ ] microsoft-iot-16
 
 Usage of this demo instance should be restricted to the event! Please set up your own instance when continuing to use Crossbar.io! Take a look at the instructions for [setting up in the cloud](http://crossbar.io/docs/Setup-in-the-Cloud/) and for [local installation](http://crossbar.io/docs/Local-Installation/).
+
+## Any questions?
+
+Tobias and/or Alex from Tavendo are around at the event. Just ask us.
+
+For questions after the event, there are mailing lists:
+
+* [Crossbar.io](https://groups.google.com/forum/#!forum/crossbario)
+* [Autobahn libraries](https://groups.google.com/forum/#!forum/autobahnws)
+* [WAMP](https://groups.google.com/forum/#!forum/wampws)
+
+or you can contact us on twitter: 
+
+@crossbario
+
+or via email
+
+<service@tavendo.de>
