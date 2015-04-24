@@ -44,6 +44,18 @@ Usage of this demo instance should be restricted to the event! Please set up you
 
 > Note to Tessel users: The Tessel does not currently pings at the WebSocket level. This means that disconnecting a Tessel will usually not be detected quickly, so that registrations for procedures persists. Since as a default only a single registration per procedure URL is allowed, this poses a problem. With an instance of Crossbar.io under you control, the dirty (but easy) solution is to restart Crossbar.io periodically during development. With our demo instance, you should use [shared registrations](http://crossbar.io/docs/Shared-Registrations/), with the invocation rule set to "last". This is also dirty, but then the Tessel v1 is very much a proof of concept.
 
+## Tessel sample code & instructions
+
+You can find a general template for an WAMP/Crossbar.io on the Tessel in [the examples](https://github.com/crossbario/crossbarexamples/tree/master/hello/tessel).
+
+Instructions for how to get started with the Tessel can be found in the [Crossbar.io documentation](http://crossbar.io/docs/Getting-started-with-Tessel/).
+ 
+The [Tessel alarm app]() is something we hacked together during a Microsoft IoT hackathon in November. This shows using some modules (accelerometer + camera).
+
+## Instructions for the Yun
+
+We have detailed [blog post](http://tavendo.com/blog/post/arduino-yun-with-autobahn/) in how to set a Yun up to communicate with Crossbar.io.
+
 ## Any questions?
 
 Questions are best asked on the mailing lists:
