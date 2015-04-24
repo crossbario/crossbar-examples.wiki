@@ -66,6 +66,31 @@ pip install pyserial
 pip install autobahn[asyncio]
 ```
 
+To test, save the following to a new file `client.py` on the Yun:
+
+```python
+from autobahn.asyncio.wamp import ApplicationSession
+from autobahn.asyncio.wamp import ApplicationRunner
+
+class MyComponent(ApplicationSession):
+
+    def onJoin(self, details):
+        print("session ready")
+
+runner = ApplicationRunner(url=u"ws://192.168.1.141:8080/ws", realm=u"realm1")
+runner.run(MyComponent)
+```
+
+and run
+
+```console
+root@Arduino:~# python client.py
+session ready
+```
+
+This means, the WAMP client has connected to Crossbar.io!
+
+
 # Resources
 
 * [Getting started with Arduino Yun and Autobahn](http://tavendo.com/blog/post/arduino-yun-with-autobahn/)
