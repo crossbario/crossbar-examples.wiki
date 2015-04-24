@@ -3,7 +3,66 @@ The [Arduino Yun](http://arduino.cc/en/Main/ArduinoBoardYun) actually is 2 devic
 * an Arduino microcontroller
 * a Linux/MIPS based computer
 
+# Reset Buttons
+
 ![](https://raw.githubusercontent.com/wiki/crossbario/crossbarexamples/images/yunResetButtons.jpg)
+
+# Expanding Disk Space
+
+The official way is [this tutorial](http://www.arduino.cc/en/Tutorial/ExpandingYunDiskSpace). Thing is, it is extremely brittle.
+
+Here is how to do via SSH:
+
+```console
+# Update and install required tools
+#
+opkg update
+opkg install e2fsprogs mkdosfs fdisk rsync
+
+# Erase partition table
+#
+dd if=/dev/zero of=/dev/sda bs=4096 count=10
+
+# create a Ext4 partition
+#
+fdisk /dev/sda
+
+# format the partition to Ext4
+#
+mkfs.ext4 /dev/sda1
+
+# Copying files from Arduino Yun flash to micro SD card
+#
+mkdir -p /mnt/sda1
+mount /dev/sda1 /mnt/sda1
+rsync -a --exclude=/mnt/ --exclude=/www/sd /overlay/ /mnt/sda1/
+umount /dev/sda1
+rm -rf /mnt/sda1
+
+# Enabling micro SD as additional disk space
+#
+uci add fstab mount
+uci set fstab.@mount[0].target=/overlay
+uci set fstab.@mount[0].device=/dev/sda1
+uci set fstab.@mount[0].fstype=ext4
+uci set fstab.@mount[0].enabled=1
+uci set fstab.@mount[0].enabled_fsck=0
+uci set fstab.@mount[0].options=rw,sync,noatime,nodiratime
+uci commit
+```
+
+# Install Autobahn
+
+```console
+
+opkg update
+
+opkg install pyopenssl
+opkg install python-openssl
+
+wget --no-check-certificate https://bootstrap.pypa.io/get-pip.py
+python get-pip.py
+```
 
 # Resources
 
