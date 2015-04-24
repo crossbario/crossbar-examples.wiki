@@ -54,7 +54,6 @@ uci commit
 # Install Autobahn
 
 ```console
-
 opkg update
 
 opkg install pyopenssl
@@ -62,6 +61,9 @@ opkg install python-openssl
 
 wget --no-check-certificate https://bootstrap.pypa.io/get-pip.py
 python get-pip.py
+
+pip install pyserial
+pip install autobahn[asyncio]
 ```
 
 # Resources
