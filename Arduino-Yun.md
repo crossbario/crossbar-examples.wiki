@@ -53,6 +53,8 @@ uci commit
 
 # Install Autobahn
 
+To install [AutobahnPython](http://autobahn.ws/python/) (for [asyncio](https://docs.python.org/3/library/asyncio.html) / [Trollius](http://trollius.readthedocs.org/)):
+
 ```console
 opkg update
 
