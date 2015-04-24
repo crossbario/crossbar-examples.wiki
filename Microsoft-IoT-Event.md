@@ -42,6 +42,8 @@ To avoid conflict between multiple applications running concurrently, we've set 
 
 Usage of this demo instance should be restricted to the event! Please set up your own instance when continuing to use Crossbar.io! Take a look at the instructions for [setting up in the cloud](http://crossbar.io/docs/Setup-in-the-Cloud/) and for [local installation](http://crossbar.io/docs/Local-Installation/).
 
+> Note to Tessel users: The Tessel does not currently pings at the WebSocket level. This means that disconnecting a Tessel will usually not be detected quickly, so that registrations for procedures persists. Since as a default only a single registration per procedure URL is allowed, this poses a problem. With an instance of Crossbar.io under you control, the dirty (but easy) solution is to restart Crossbar.io periodically during development. With our demo instance, you should use [shared registrations](http://crossbar.io/docs/Shared-Registrations/), with the invocation rule set to "last". This is also dirty, but then the Tessel v1 is very much a proof of concept.
+
 ## Any questions?
 
 Questions are best asked on the mailing lists:
