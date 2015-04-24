@@ -15,9 +15,11 @@ We offer a Crossbar.io demo instance for use by IoT hackers at Microsoft TechCam
 
 To access this instance, use the URL
 
+```
 ws://crossbar-on-azure-iot.cloudapp.net:80/ws 
+```
 
-for the connection (replacs 'wsuri' with this in most example code).
+for the connection (replaces `wsuri` with this in most example code).
 
 To avoid conflict between multiple applications running concurrently, we've set up several realms. When you pick a realm, please check the box next to it (you need to "Edit" the page).
 
@@ -48,14 +50,4 @@ Questions are best asked on the mailing lists:
 * [Autobahn libraries](https://groups.google.com/forum/#!forum/autobahnws)
 * [WAMP](https://groups.google.com/forum/#!forum/wampws)
 
-or you can contact us on twitter: 
-
-@crossbario
-
-on IRC
-
-freenode/autobahn
-
-or via email
-
-<service@tavendo.de>
+or you can contact us on twitter `@crossbario`, on IRC `freenode / #autobahn` or via email `service@tavendo.de`.
