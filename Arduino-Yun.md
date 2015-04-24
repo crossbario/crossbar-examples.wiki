@@ -3,6 +3,13 @@ The [Arduino Yun](http://arduino.cc/en/Main/ArduinoBoardYun) actually is 2 devic
 * an Arduino microcontroller
 * a Linux/MIPS based computer
 
+To get the Yun hooked up to Crossbar.io, these are the necessary steps:
+
+1. hook up the Yun to your network and SSH access
+2. expand the disk space via SD card
+3. install Autobahn
+4. disable the (default) serial bridge
+
 # Reset Buttons
 
 ![](https://raw.githubusercontent.com/wiki/crossbario/crossbarexamples/images/yunResetButtons.jpg)
