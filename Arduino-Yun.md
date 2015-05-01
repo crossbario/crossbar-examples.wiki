@@ -14,6 +14,15 @@ To get the Yun hooked up to Crossbar.io, these are the necessary steps:
 
 ![](https://raw.githubusercontent.com/wiki/crossbario/crossbarexamples/images/yunResetButtons.jpg)
 
+# SSH Public Key Access
+
+One difference is that to enable public key based authentication for root, the authorized public keys need to be added to the following file (and not the usual `/root/.ssh/authorized_keys`): 
+
+```console
+vi /etc/dropbear/authorized_keys
+chmod 0600 /etc/dropbear/authorized_keys
+```
+
 # Expanding Disk Space
 
 The official way is [this tutorial](http://www.arduino.cc/en/Tutorial/ExpandingYunDiskSpace). Thing is, it is extremely brittle.
