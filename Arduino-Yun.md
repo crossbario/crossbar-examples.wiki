@@ -14,6 +14,29 @@ To get the Yun hooked up to Crossbar.io, these are the necessary steps:
 
 ![](https://raw.githubusercontent.com/wiki/crossbario/crossbarexamples/images/yunResetButtons.jpg)
 
+# Update Image
+
+Check your Internet connection:
+
+```console
+root@linino:~# ping download.linino.org
+PING download.linino.org (88.198.63.58): 56 data bytes
+64 bytes from 88.198.63.58: seq=0 ttl=56 time=12.264 ms
+64 bytes from 88.198.63.58: seq=1 ttl=56 time=12.033 ms
+64 bytes from 88.198.63.58: seq=2 ttl=56 time=11.337 ms
+^C
+```
+
+[Upgrade the image](http://wiki.linino.org/doku.php?id=wiki:upgradeimage):
+
+```console
+cd /tmp
+wget http://download.linino.org/linino_distro/master/latest/openwrt-ar71xx-generic-linino-yun-16M-250k-squashfs-sysupgrade.bin
+sysupgrade -v -n openwrt-ar71xx-generic-linino-yun-16M-250k-squashfs-sysupgrade.bin
+```
+
+**Important: (1) this will scratch all your software and configuration and (2) the root password will be *doghunter***
+
 # SSH Public Key Access
 
 One difference is that to enable public key based authentication for root, the authorized public keys need to be added to the following file (and not the usual `/root/.ssh/authorized_keys`): 
