@@ -14,6 +14,69 @@ To get the Yun hooked up to Crossbar.io, these are the necessary steps:
 
 ![](https://raw.githubusercontent.com/wiki/crossbario/crossbarexamples/images/yunResetButtons.jpg)
 
+# Networking
+
+Check current network interface configuration:
+
+```console
+root@linino:~# ifconfig
+eth1      Link encap:Ethernet  HWaddr 90:A2:DA:FB:09:19
+          inet addr:192.168.1.141  Bcast:192.168.1.255  Mask:255.255.255.0
+          UP BROADCAST RUNNING MULTICAST  MTU:1500  Metric:1
+          RX packets:49781 errors:0 dropped:5285 overruns:0 frame:0
+          TX packets:10768 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000
+          RX bytes:6916577 (6.5 MiB)  TX bytes:776163 (757.9 KiB)
+          Interrupt:4
+
+lo        Link encap:Local Loopback
+          inet addr:127.0.0.1  Mask:255.0.0.0
+          UP LOOPBACK RUNNING  MTU:16436  Metric:1
+          RX packets:54 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:54 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:0
+          RX bytes:4440 (4.3 KiB)  TX bytes:4440 (4.3 KiB)
+
+wlan0     Link encap:Ethernet  HWaddr 90:A2:DA:F3:09:19
+          inet addr:192.168.240.1  Bcast:192.168.240.255  Mask:255.255.255.0
+          UP BROADCAST RUNNING MULTICAST  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:19 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000
+          RX bytes:0 (0.0 B)  TX bytes:3633 (3.5 KiB)
+```
+
+Add default route
+
+```console
+root@linino:~# route add default gw 192.168.1.1 eth1
+root@linino:~# netstat -lr
+Kernel IP routing table
+Destination     Gateway         Genmask         Flags   MSS Window  irtt Iface
+default         192.168.1.1     0.0.0.0         UG        0 0          0 eth1
+192.168.1.0     *               255.255.255.0   U         0 0          0 eth1
+192.168.240.0   *               255.255.255.0   U         0 0          0 wlan0
+root@linino:~# ping download.linino.org
+PING download.linino.org (88.198.63.58): 56 data bytes
+64 bytes from 88.198.63.58: seq=0 ttl=56 time=18.869 ms
+64 bytes from 88.198.63.58: seq=1 ttl=56 time=18.430 ms
+...
+```
+
+Check for listening daemons:
+
+```console
+root@linino:~# netstat -plnt
+Active Internet connections (only servers)
+Proto Recv-Q Send-Q Local Address           Foreign Address         State       PID/Program name
+tcp        0      0 0.0.0.0:9955            0.0.0.0:*               LISTEN      1544/alljoyn-daemon
+tcp        0      0 0.0.0.0:80              0.0.0.0:*               LISTEN      1431/uhttpd
+tcp        0      0 0.0.0.0:53              0.0.0.0:*               LISTEN      1520/dnsmasq
+tcp        0      0 0.0.0.0:22              0.0.0.0:*               LISTEN      1422/dropbear
+tcp        0      0 0.0.0.0:443             0.0.0.0:*               LISTEN      1431/uhttpd
+netstat: /proc/net/tcp6: No such file or directory
+root@linino:~#
+```
 # Update Image
 
 Check your Internet connection:
