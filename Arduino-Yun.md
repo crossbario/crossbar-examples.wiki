@@ -217,15 +217,35 @@ To install [AutobahnPython](http://autobahn.ws/python/) (for [asyncio](https://d
 
 ```console
 opkg update
-
 opkg install pyopenssl
 opkg install python-openssl
+```
 
+Install Pip
+
+```console
 wget --no-check-certificate https://bootstrap.pypa.io/get-pip.py
 python get-pip.py
+```
 
-pip install pyserial
-pip install autobahn[asyncio]
+You should now have both Python and Pip avaible:
+
+```console
+root@linino:~# which python
+/usr/bin/python
+root@linino:~# python -V
+Python 2.7.3
+root@linino:~# which pip
+/usr/bin/pip
+root@linino:~# pip --version
+pip 6.1.1 from /usr/lib/python2.7/site-packages (python 2.7)
+```
+
+Now install Python support for serial ports and Autobahn for asyncio:
+
+```
+pip install --upgrade pyserial
+pip install --upgrade autobahn[asyncio]
 ```
 
 To test, save the following to a new file `client.py` on the Yun:
