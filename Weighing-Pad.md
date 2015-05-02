@@ -1,3 +1,4 @@
+# BOM
 
 * 1 x Arduino Yun, e.g. [this](http://store.arduino.cc/product/A000008) or [this](http://www.watterott.com/de/Arduino-YN?x48ce9=077c146c45b200611345e63c1dfee09c) - **60 Euro**
 * 1 x Micro-USB power supply, 5V / 2A, e.g. [this](http://www.amazon.de/Steckernetzteil-Micro-USB-2000mA-Raspberry-Banana/dp/B00EZ5Z2JK) or [this](http://www.amazon.de/Industrie-Standard-Steckernetzteil-HNP13-2USB-schwarz/dp/B00M4CPTYE) - **10 Euro**
@@ -11,5 +12,13 @@
 
 Total BOM: **180 Euro**.
 
+# Connectivity
 
-GND, 5V, LED-Data-IN
+The 6 weighing pads are connected to the base station over 6 cables using Mini-DIN. Each cable has 6+1 poles:
+
+* GND
+* 5V
+* Digital Out 1 (for LED)
+* Analog IN 1 - 4 (for pressure sensors)
+
+
