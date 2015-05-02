@@ -1,3 +1,26 @@
+# Conductive Plastic
+
+We are using [Linqstat Electrically Conductive Film](http://www.caplinq.com/electrically-conductive-plastic-film.html) for our pressure sensors.
+
+We have settled on using a product from the [LINQSTAT Mid-Level (≤50,000 ohms/sq) Electrically Conductive Film (LINQSTAT MVCF S-Series)](http://www.caplinq.com/index.php?option=com_virtuemart&Itemid=102&category_id=14&lang=en&page=shop.product_details&product_id=603).
+
+The two products we considered are:
+
+* [MVCF-80012BT10KS/2](http://www.caplinq.com/8-mil-linqstat-mid-level-electrically-volume-conductive-plastic-antistatic-sheeting-12-in.-roll-mvcf-80012bt10ks/2.html)
+* [MVCF-40012BT50KS/2](http://www.caplinq.com/4-mil-linqstat-mid-level-electrically-volume-conductive-plastic-antistatic-sheeting-12-in.-roll-mvcf-40012bt50ks/2.html)
+
+The vendor has the following to say: [Which Linqstat product is right for pressure sensors? ](http://caplinq.com/blog/which-linqstat-product-is-right-for-pressure-sensors_890/)
+
+In particular:
+
+> The thinner sheets are less sensitive to pressure changes than the thicker ones (because essentially by reducing the thickness, you increase the conductivity). The minimum thickness suitable for pressure sensors is 4mil, but the 6-mil and 8-mil thicknesses are more common for pressure sensors.
+
+
+More information:
+
+* [Difference in Surface Resistivity of Linqstat Volume Conductive Films ](https://www.youtube.com/watch?v=bX_oo1hr1ag)
+* [How to measure surface resistivity of plastic conductive films ](https://www.youtube.com/watch?v=Kl4RpZTfTbI)
+
 # BOM
 
 * 1 x Arduino Yun, e.g. [this](http://store.arduino.cc/product/A000008) or [this](http://www.watterott.com/de/Arduino-YN?x48ce9=077c146c45b200611345e63c1dfee09c) - **60 Euro**
