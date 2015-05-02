@@ -100,6 +100,33 @@ sysupgrade -v -n openwrt-ar71xx-generic-linino-yun-16M-250k-squashfs-sysupgrade.
 
 **Important: (1) this will scratch all your software and configuration and (2) the root password will be *doghunter***
 
+After you have upgraded the image, you will see the following when logging in:
+
+```console
+BusyBox v1.19.4 (2015-03-04 21:53:53 CET) built-in shell (ash)
+Enter 'help' for a list of built-in commands.
+
+      ___                   ___                       ___           ___
+     /\__\      ___        /\__\          ___        /\__\         /\  \
+    /:/  /     /\  \      /::|  |        /\  \      /::|  |       /::\  \
+   /:/  /      \:\  \    /:|:|  |        \:\  \    /:|:|  |      /:/\:\  \
+  /:/  /       /::\__\  /:/|:|  |__      /::\__\  /:/|:|  |__   /:/  \:\  \
+ /:/__/     __/:/\/__/ /:/ |:| /\__\  __/:/\/__/ /:/ |:| /\__\ /:/__/ \:\__\
+ \:\  \    /\/:/  /    \/__|:|/:/  / /\/:/  /    \/__|:|/:/  / \:\  \ /:/  /
+  \:\  \   \::/__/         |:/:/  /  \::/__/         |:/:/  /   \:\  /:/  /
+   \:\  \   \:\__\         |::/  /    \:\__\         |::/  /     \:\/:/  /
+    \:\__\   \/__/         /:/  /      \/__/         /:/  /       \::/  /
+     \/__/                 \/__/                     \/__/         \/__/
+                                                                                
+            _______                     ________        __
+           |       |.-----.-----.-----.|  |  |  |.----.|  |_
+           |   -   ||  _  |  -__|     ||  |  |  ||   _||   _|
+           |_______||   __|_____|__|__||________||__|  |____|
+                    |__| W I R E L E S S   F R E E D O M
+
+root@linino:~#
+```
+
 # SSH Public Key Access
 
 One difference is that to enable public key based authentication for root, the authorized public keys need to be added to the following file (and not the usual `/root/.ssh/authorized_keys`): 
@@ -157,6 +184,31 @@ Now reboot your Yun:
 
 ```console
 reboot
+```
+
+After rebooting, you should have a large amount of free space:
+
+```console
+root@linino:~# df -h /
+Filesystem                Size      Used Available Use% Mounted on
+rootfs                   14.8G    355.1M     13.7G   2% /
+```
+
+This is what's got mounted:
+
+```console
+root@linino:~# mount
+rootfs on / type rootfs (rw)
+/dev/root on /rom type squashfs (ro,relatime)
+proc on /proc type proc (rw,noatime)
+sysfs on /sys type sysfs (rw,noatime)
+tmpfs on /tmp type tmpfs (rw,nosuid,nodev,noatime)
+tmpfs on /dev type tmpfs (rw,noatime,size=512k,mode=755)
+devpts on /dev/pts type devpts (rw,noatime,mode=600)
+/dev/sda1 on /overlay type ext4 (rw,sync,noatime,nodiratime,user_xattr,barrier=1,data=ordered)
+overlayfs:/overlay on / type overlayfs (rw,relatime,lowerdir=/,upperdir=/overlay)
+debugfs on /sys/kernel/debug type debugfs (rw,relatime)
+none on /proc/bus/usb type usbfs (rw,relatime)
 ```
 
 # Install Autobahn
