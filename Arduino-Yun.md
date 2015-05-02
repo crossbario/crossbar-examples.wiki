@@ -77,7 +77,21 @@ tcp        0      0 0.0.0.0:443             0.0.0.0:*               LISTEN      
 netstat: /proc/net/tcp6: No such file or directory
 root@linino:~#
 ```
-# Update Image
+
+# Update latest Yun firmware
+
+```console
+root@linino:~# run-sysupgrade openwrt-ar71xx-generic-yun-16M-squashfs-sysupgrade.bin 
+Sending TERM to remaining processes ... uSDaemon uhttpd dbus-daemon dnsmasq avahi-daemon alljoyn-daemon thd ntpd syslogd klogd hotplug2 ubusd netifd 
+Sending KILL to remaining processes ... uhttpd 
+Switching to ramdisk...
+Performing system upgrade...
+Unlocking firmware ...
+Writing from <stdin> to firmware ...  [w]
+Upgrade completed
+Rebooting system...
+```
+# Update Image to Linino firmware
 
 Check your Internet connection:
 
