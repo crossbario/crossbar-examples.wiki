@@ -1,4 +1,8 @@
-# Conductive Plastic
+## Assembly
+
+Each **Weighing Pad** station consists of an Arduino Yun with 6 pluggable weighing pads. Each weighing pad does have 2 pressure sensors and 1 RGB LED.
+
+## Conductive Plastic
 
 We are using [Linqstat Electrically Conductive Film](http://www.caplinq.com/electrically-conductive-plastic-film.html) for our pressure sensors.
 
@@ -15,13 +19,16 @@ In particular:
 
 > The thinner sheets are less sensitive to pressure changes than the thicker ones (because essentially by reducing the thickness, you increase the conductivity). The minimum thickness suitable for pressure sensors is 4mil, but the 6-mil and 8-mil thicknesses are more common for pressure sensors.
 
-
 More information:
 
 * [Difference in Surface Resistivity of Linqstat Volume Conductive Films ](https://www.youtube.com/watch?v=bX_oo1hr1ag)
 * [How to measure surface resistivity of plastic conductive films ](https://www.youtube.com/watch?v=Kl4RpZTfTbI)
 
-# BOM
+## Copper Foil
+
+It's critical that the copper foil used has an electrically conductive adhesive.
+
+## BOM
 
 * 1 x Arduino Yun, e.g. [this](http://store.arduino.cc/product/A000008) or [this](http://www.watterott.com/de/Arduino-YN?x48ce9=077c146c45b200611345e63c1dfee09c) - **60 Euro**
 * 1 x Micro-USB power supply, 5V / 2A, e.g. [this](http://www.amazon.de/Steckernetzteil-Micro-USB-2000mA-Raspberry-Banana/dp/B00EZ5Z2JK) or [this](http://www.amazon.de/Industrie-Standard-Steckernetzteil-HNP13-2USB-schwarz/dp/B00M4CPTYE) - **10 Euro**
@@ -35,7 +42,7 @@ More information:
 
 Total BOM: **180 Euro**.
 
-# Connectivity
+## Connectivity
 
 The 6 weighing pads are connected to the base station over 6 cables using Mini-DIN. Each cable has 6+1 poles:
 
