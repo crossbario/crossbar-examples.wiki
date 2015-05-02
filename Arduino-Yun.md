@@ -171,9 +171,29 @@ chmod 0600 /etc/dropbear/authorized_keys
 
 # Expanding Disk Space
 
-The official way is [this tutorial](http://www.arduino.cc/en/Tutorial/ExpandingYunDiskSpace). Thing is, it is extremely brittle.
+The official way is [this tutorial](http://www.arduino.cc/en/Tutorial/ExpandingYunDiskSpace). Thing is, it is extremely brittle. Here is how to do via SSH.
 
-Here is how to do via SSH:
+Before expansion, free flash will look like this:
+
+```console
+root@Arduino:~# df -h /
+Filesystem                Size      Used Available Use% Mounted on
+rootfs                    6.9M      1.0M      5.9M  15% /
+root@Arduino:~# mount
+rootfs on / type rootfs (rw)
+/dev/root on /rom type squashfs (ro,relatime)
+proc on /proc type proc (rw,noatime)
+sysfs on /sys type sysfs (rw,noatime)
+tmpfs on /tmp type tmpfs (rw,nosuid,nodev,noatime,size=30560k)
+tmpfs on /dev type tmpfs (rw,noatime,size=512k,mode=755)
+devpts on /dev/pts type devpts (rw,noatime,mode=600)
+/dev/mtdblock3 on /overlay type jffs2 (rw,noatime)
+overlayfs:/overlay on / type overlayfs (rw,relatime,lowerdir=/,upperdir=/overlay)
+debugfs on /sys/kernel/debug type debugfs (rw,relatime)
+none on /proc/bus/usb type usbfs (rw,relatime)
+```
+
+To expand:
 
 ```console
 # Update and install required tools
