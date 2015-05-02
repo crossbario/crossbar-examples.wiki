@@ -1,6 +1,6 @@
 ## Assembly
 
-Each **Weighing Pad** station consists of an Arduino Yun with 6 pluggable weighing pads. Each weighing pad does have 2 pressure sensors and 1 RGB LED.
+Each **Weighing Pad** station consists of an Arduino Yun with 6 pluggable weighing pads, and each weighing pad has 2 pressure sensors and 1 RGB LED.
 
 ## Conductive Plastic
 
