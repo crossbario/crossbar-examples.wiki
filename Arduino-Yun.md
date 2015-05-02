@@ -127,7 +127,7 @@ dd if=/dev/zero of=/dev/sda bs=4096 count=10
 
 # create a Ext4 partition
 #
-fdisk /dev/sda
+(echo o; echo n; echo p; echo 1; echo ; echo; echo w) | fdisk /dev/sda
 
 # format the partition to Ext4
 #
@@ -151,6 +151,12 @@ uci set fstab.@mount[0].enabled=1
 uci set fstab.@mount[0].enabled_fsck=0
 uci set fstab.@mount[0].options=rw,sync,noatime,nodiratime
 uci commit
+```
+
+Now reboot your Yun:
+
+```console
+reboot
 ```
 
 # Install Autobahn
