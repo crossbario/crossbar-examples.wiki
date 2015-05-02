@@ -129,6 +129,23 @@ Enter 'help' for a list of built-in commands.
 root@linino:~#
 ```
 
+# Git
+
+To install Git:
+
+```console
+opkg update
+opkg install git
+```
+
+You might need to apply
+
+```console
+ln -s $(which git) /usr/libexec/git-core/git
+```
+
+due to [this](https://dev.openwrt.org/ticket/11930) bug.
+
 # SSH Public Key Access
 
 One difference is that to enable public key based authentication for root, the authorized public keys need to be added to the following file (and not the usual `/root/.ssh/authorized_keys`): 
