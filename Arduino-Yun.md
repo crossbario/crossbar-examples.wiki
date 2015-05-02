@@ -90,6 +90,8 @@ PING download.linino.org (88.198.63.58): 56 data bytes
 ^C
 ```
 
+http://www.arduino.cc/en/Tutorial/YunSysupgrade
+
 [Upgrade the image](http://wiki.linino.org/doku.php?id=wiki:upgradeimage):
 
 ```console
