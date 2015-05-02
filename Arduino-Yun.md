@@ -211,6 +211,7 @@ dd if=/dev/zero of=/dev/sda bs=4096 count=10
 
 # format the partition to Ext4
 #
+umount /dev/sda1
 mkfs.ext4 /dev/sda1
 
 # Copying files from Arduino Yun flash to micro SD card
